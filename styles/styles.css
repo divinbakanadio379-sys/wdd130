@@ -16,6 +16,12 @@ footer {
     margin: 0 auto;
 }
 
+header,
+footer {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
 nav {
     background-color: steelblue;
     padding: 1rem;
@@ -49,10 +55,6 @@ main {
     grid-column: 2/3;
     margin: 1rem;
 }
-
-/* main {
-    max-width: 640px;
-} */
 
 main img {
     width: 150px;
