@@ -71,60 +71,9 @@ article {
 }
 
 .socialmedia {
-    text-decoration: none;
-}
-
-.socialmedia {
     margin-left: 4rem;
     gap: 10px;
-}
-
-.hero {
-    position: relative;
-}
-
-.hero img {
-    display: block;
-    width: 100%;
-    height: auto;
-
-}
-
-h1 {
-    position: absolute;
-    top: 20px;
-    width: 100%;
-    padding: 16px;
-    text-align: center;
-    opacity: .7;
-    background-color: var(--accent1-color);
-    color: #fff;
-}
-
-article {
-    position: absolute;
-    top: 5rem;
-    color: #fff;
-    opacity: .7;
-}
-
-article p {
-    background-color: #264653;
-}
-
-.hero article img {
-    float: right;
-    width: 50px;
-    border: none;
-    box-shadow: 0 0 10px var(--primary-color);
-    margin-top: 27px;
-    margin-right: 20px;
-}
-
-.maino {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    text-decoration: none;
 }
 
 .adventures {
@@ -159,4 +108,93 @@ footer {
 
 .footer-para {
     text-align: center;
+}
+
+/* ---------------Contact css version------------------- */
+.company-box,
+p {
+    text-align: center;
+    padding: 5px;
+    font-weight: bold;
+}
+
+.informations {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+td {
+    position: relative;
+    left: -10px;
+}
+
+.info table {
+    width: 100%;
+    padding: 10px;
+    border: none;
+}
+.localisation{
+    width: 400px;
+    height: 100%;
+}
+.radio {
+    margin: 10px;
+}
+
+input {
+    margin: 7px 0;
+    padding: 8px;
+    border-radius: 6px;
+}
+input:hover {
+        background-color: #088f8f;
+        color: #fff;
+        transition: .6s;
+        cursor: pointer;
+        box-shadow: 0 0 10px var(--accent1-color);
+}
+.name-email-input {
+    width: 100%;
+}
+
+.subscribe {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-size: 13px;
+    margin: 3px 0;
+    font-weight: 400;
+}
+
+.msg {
+    width: 95%;
+}
+
+textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+}
+
+button {
+    width: 95%;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #088f8f;
+    color: #fff;
+    transition: .6s;
+    cursor: pointer;
+    box-shadow: 0 0 10px var(--accent1-color);
+}
+
+button:active {
+    background-color: coral;
 }
