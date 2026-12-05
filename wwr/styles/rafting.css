@@ -7,8 +7,8 @@
 :root {
     --primary-color: #002d54;
     --secondary-color: #088f8f;
-    --accent1-color: #080a0a;
-    --accent2-color: #29c46acf;
+    --accent1-color: #6f7365;
+    --accent2-color: #d9c1a3;
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
@@ -106,6 +106,15 @@ h2 {
  }
  .socialmedia a {
      text-decoration: none;
+ }
+
+ .nav-header a:hover {
+     background-color: var(--secondary-color);
+     color: #fff;
+ }
+
+ footer {
+     background-color: var(--accent2-color);
  }
 /* ---------------------- */
 
