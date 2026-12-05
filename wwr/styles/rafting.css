@@ -17,7 +17,7 @@ body {
     font-family: var(--body-font);
     color: var(--accent1-color);
 }
-/* --------------about page------------- */
+
 header,
 main,
 footer {
@@ -47,6 +47,11 @@ nav {
     background-color: #fff;
 }
 
+.nav-header a:hover {
+    background-color: var(--secondary-color);
+    color: #fff;
+}
+
 .rafting_logo {
     width: 50px;
 }
@@ -56,71 +61,64 @@ h2 {
     font-family: var(--heading-font);
     color: var(--primary-color);
 }
-/* ---------update boxes------------- */
+
+h2 {
+    text-align: center;
+    padding: 10px;
+}
+
 .history-box {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
 }
-.hero .image {
-    width: 100%;
-}
+
 .hero {
-     position: relative;
- }
- .hero img {
-     display: block;
-     width: 100%;
-     height: auto;
- }
- .h1 {
-     position: absolute;
-     top: 20px;
-     width: 100%;
-     padding: 16px;
-     text-align: center;
-     opacity: 0.7;
-     background-color: var(--accent1-color);
-     color: #fff;
- }
- .hero article {
+    position: relative;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero h1 {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    opacity: 0.7;
+    background-color: var(--accent1-color);
+    color: #fff;
+}
+
+.hero article {
     padding: 1px 2px;
     position: absolute;
     opacity: 0.7;
     background-color: var(--accent1-color);
     color: #fff;
-
     bottom: 20px;
     left: 20px;
     right: 20px;
- }
- .hero article img {
+}
+
+.hero article img {
     float: right;
     width: 80px;
     padding: 18px 5px;
- }
- .all_para {
+}
+
+.all_para {
     font-size: 0.9rem;
     font-weight: 500;
     text-align: justify;
- }
- .socialmedia a {
-     text-decoration: none;
- }
+}
 
- .nav-header a:hover {
-     background-color: var(--secondary-color);
-     color: #fff;
- }
-
- footer {
-     background-color: var(--accent2-color);
- }
-/* ---------------------- */
-
-h2 {
-    text-align: center;
-    padding: 10px;
+.socialmedia a {
+    text-decoration: none;
 }
 
 .nav-header,
@@ -166,6 +164,7 @@ footer {
     align-items: center;
     padding: 10px;
     color: #fff;
+    border-top: 5px solid var(--accent2-color);
 }
 
 .footer-para {
@@ -196,10 +195,12 @@ td {
     padding: 10px;
     border: none;
 }
-.localisation{
+
+.localisation {
     width: 400px;
     height: 100%;
 }
+
 .radio {
     margin: 10px;
 }
@@ -209,13 +210,15 @@ input {
     padding: 8px;
     border-radius: 6px;
 }
+
 input:hover {
-        background-color: #088f8f;
-        color: #fff;
-        transition: .6s;
-        cursor: pointer;
-        box-shadow: 0 0 10px var(--accent1-color);
+    background-color: var(--secondary-color);
+    color: #fff;
+    transition: .6s;
+    cursor: pointer;
+    box-shadow: 0 0 10px var(--accent1-color);
 }
+
 .name-email-input {
     width: 100%;
 }
@@ -247,10 +250,11 @@ button {
     background-color: var(--primary-color);
     border: none;
     border-radius: 5px;
+    color: #fff;
 }
 
 button:hover {
-    background-color: #088f8f;
+    background-color: var(--secondary-color);
     color: #fff;
     transition: .6s;
     cursor: pointer;
@@ -258,6 +262,5 @@ button:hover {
 }
 
 button:active {
-    background-color: coral;
+    background-color: var(--accent2-color);
 }
-/* -----------------------Trips page------------------- */
