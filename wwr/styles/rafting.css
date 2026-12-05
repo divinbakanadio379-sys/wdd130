@@ -17,7 +17,7 @@ body {
     font-family: var(--body-font);
     color: var(--accent1-color);
 }
-
+/* --------------about page------------- */
 header,
 main,
 footer {
@@ -56,6 +56,52 @@ h2 {
     font-family: var(--heading-font);
     color: var(--secondary-color);
 }
+/* ---------update boxes------------- */
+.history-box {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.hero .image {
+    width: 100%;
+}
+.hero {
+     position: relative;
+ }
+ .hero img {
+     display: block;
+     width: 100%;
+     height: auto;
+ }
+ .h1-one {
+     position: absolute;
+     top: 20px;
+     width: 100%;
+     padding: 16px;
+     text-align: center;
+     opacity: 0.7;
+     background-color: var(--accent1-color);
+     color: #fff;
+ }
+ .hero article {
+    padding: 1px 2px;
+    position: absolute;
+    bottom: 0;
+    opacity: 0.7;
+    background-color: var(--accent1-color);
+    color: #fff;
+ }
+ .hero article img {
+    float: right;
+    width: 80px;
+    padding: 18px 5px;
+ }
+ .all_para {
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-align: justify;
+ }
+/* ---------------------- */
 
 h2 {
     text-align: center;
@@ -110,7 +156,7 @@ footer {
     text-align: center;
 }
 
-/* ---------------Contact css version------------------- */
+/* ---------------Contact page------------------- */
 .company-box,
 p {
     text-align: center;
@@ -198,3 +244,4 @@ button:hover {
 button:active {
     background-color: coral;
 }
+/* -----------------------Trips page------------------- */
