@@ -5,10 +5,10 @@
 }
 
 :root {
-    --primary-color: #d9c8fa;
+    --primary-color: #002d54;
     --secondary-color: #088f8f;
-    --accent1-color: #264653;
-    --accent2-color: #29c46a;
+    --accent1-color: #080a0a;
+    --accent2-color: #29c46acf;
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
@@ -54,7 +54,7 @@ nav {
 h1,
 h2 {
     font-family: var(--heading-font);
-    color: var(--secondary-color);
+    color: var(--primary-color);
 }
 /* ---------update boxes------------- */
 .history-box {
@@ -73,7 +73,7 @@ h2 {
      width: 100%;
      height: auto;
  }
- .h1-one {
+ .h1 {
      position: absolute;
      top: 20px;
      width: 100%;
@@ -86,10 +86,13 @@ h2 {
  .hero article {
     padding: 1px 2px;
     position: absolute;
-    bottom: 0;
     opacity: 0.7;
     background-color: var(--accent1-color);
     color: #fff;
+
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
  }
  .hero article img {
     float: right;
@@ -100,6 +103,9 @@ h2 {
     font-size: 0.9rem;
     font-weight: 500;
     text-align: justify;
+ }
+ .socialmedia a {
+     text-decoration: none;
  }
 /* ---------------------- */
 
@@ -150,6 +156,7 @@ footer {
     justify-content: space-evenly;
     align-items: center;
     padding: 10px;
+    color: #fff;
 }
 
 .footer-para {
